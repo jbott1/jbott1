@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Jimmy Bott
 
-<!--
-**jbott1/jbott1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I turn complicated approval processes and access rules into software people can use, test and trust.
 
-Here are some ideas to get you started:
+I'm a full-stack engineer in Columbus, Ohio. I work across the whole problem: the API contract, the Java service, the React interface, the workflow behind it and the Kubernetes deployment that runs it.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### How I work
+
+- **Contract first.** Teams build in parallel when the API is agreed before the code.
+- **Built to be trusted.** Access control and tests are part of the feature.
+- **AI with evidence.** I direct AI coding agents, and tests and review decide what gets accepted.
+
+### What I use
+
+Java, Spring Boot, React, TypeScript, Camunda, Oracle, Kubernetes, OAuth/OIDC
+
+### Find me
+
+[LinkedIn](https://www.linkedin.com/in/jameshbott/)
+
+Views are my own.
