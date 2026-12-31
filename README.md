@@ -1,4 +1,4 @@
-# Hi, I'm Jimmy Bott
+# Hi, I'm James Bott
 
 I turn complicated approval processes and access rules into software people can use, test and trust.
 
